@@ -1,0 +1,27 @@
+﻿<Window x:Class="tetris.GameEnd"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Конец игры" Height="300" Width="300"
+        Background="White" Icon="C:\Users\admin\Desktop\tetris\Снимок экрана 2025-05-18 144153.ico" ResizeMode="CanMinimize">
+    <Grid>
+        <Grid.Background>
+            <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                <GradientStop Color="Black"/>
+                <GradientStop Color="White" Offset="1"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+        <TextBlock Margin="0,142,0,0" HorizontalAlignment="Center" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Name="Text_Block" Foreground="red" />
+        <Canvas>
+            <Image Source="C:\Users\admin\Desktop\tetris\close_11145975.png"
+   Width="44" Height="42"
+   Canvas.Left="128" Canvas.Top="194"
+   IsHitTestVisible="False" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            <Button x:Name="Button1"
+     Style="{StaticResource ImageButtonStyle}"
+    Width="73" Height="69"
+    Canvas.Left="619" Canvas.Top="0"
+    Background="Transparent"
+    Click="Button_Click_Close"/>
+        </Canvas>
+    </Grid>
+</Window>

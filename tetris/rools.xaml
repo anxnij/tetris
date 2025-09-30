@@ -1,0 +1,74 @@
+﻿<Window x:Class="tetris.rools"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:tetris"
+        mc:Ignorable="d"
+        Title="Правила" Height="527" Width="984" ResizeMode="CanMinimize" Icon="C:\Users\admin\Desktop\tetris\Снимок экрана 2025-05-18 144153.ico">
+    <Grid Margin="0,0,0,7">
+        <Image HorizontalAlignment="Left" Height="100" Margin="85,72,0,0" VerticalAlignment="Top" Width="100"/>
+        <Image HorizontalAlignment="Left" Height="64" Margin="434,125,0,0" VerticalAlignment="Top" Width="179"/>
+        <Image HorizontalAlignment="Left" Height="116" Margin="419,271,0,0" VerticalAlignment="Top" Width="305"/>
+        <Label Content="Вот все фигуры, которые появятся в ходе игры" HorizontalAlignment="Left" Margin="68,10,0,0" VerticalAlignment="Top" FontFamily="Times New Roman" FontSize="18" FontWeight="Bold" FontStyle="Italic">
+            <Label.Foreground>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="#FF38F306" Offset="1"/>
+                    <GradientStop Color="#FEDE0CE0" Offset="0.015"/>
+                </LinearGradientBrush>
+            </Label.Foreground>
+        </Label>
+        <Label Content="С помощью показанных ниже клавиш" HorizontalAlignment="Left" Margin="602,16,0,0" VerticalAlignment="Top" Width="275" Background="{x:Null}" FontFamily="Times New Roman" FontSize="16"/>
+        <Label Content="можно изменять направление фигуры, а также ускорить ее падение с помощью 'S'" HorizontalAlignment="Left" Margin="469,40,0,0" VerticalAlignment="Top" FontFamily="Times New Roman" FontSize="14" Width="515"/>
+        <Label Content="Нажав на пробел, Вы можете начать игру заново" HorizontalAlignment="Left" Margin="565,180,0,0" VerticalAlignment="Top" FontFamily="Trebuchet MS" FontSize="14"/>
+        <Label Content="'Score' это Ваш счёт побед за раунд" HorizontalAlignment="Left" Margin="164,258,0,0" VerticalAlignment="Top" Background="#00000000" FontFamily="Sitka Subheading" FontSize="16" FontStyle="Italic">
+            <Label.Foreground>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="White" Offset="1"/>
+                    <GradientStop Color="#FFFBFBFB" Offset="0.988"/>
+                    <GradientStop Color="#FF0033FF" Offset="0.94"/>
+                </LinearGradientBrush>
+            </Label.Foreground>
+        </Label>
+        <Label Content="'Level' это Ваш уровень, который увеличивается после каждой собранной строки" HorizontalAlignment="Left" Margin="50,232,0,0" VerticalAlignment="Top" FontFamily="Times New Roman" FontSize="14" FontStyle="Italic">
+            <Label.Foreground>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="#FFFD00FF" Offset="1"/>
+                </LinearGradientBrush>
+            </Label.Foreground>
+        </Label>
+        <Label Content="ПОМНИТЕ! С КАЖДЫМ РАУНДОМ СКОРОСТЬ ПАДЕНИЯ ФИГУР БУДЕТ УВЕЛИЧИВАТЬСЯ!" HorizontalAlignment="Left" Margin="131,407,0,0" VerticalAlignment="Top" />
+        <Canvas Margin="0,0,0,10">
+            <Image Source="C:\Users\admin\Desktop\tetris\chat-box_7913200.png"
+Width="92" Height="63"
+Canvas.Left="886" Canvas.Top="361"
+IsHitTestVisible="False"/>
+            <Button x:Name="Button1"
+ Style="{StaticResource ImageButtonStyle}"
+ Width="62" Height="59"
+ Canvas.Left="901"
+ Background="Transparent"
+ Click="Button_Click" Canvas.Top="361"/>
+
+            <!-- Кнопка 4 -->
+            <Image Source="C:\Users\admin\Desktop\tetris\reply_7236850.png"
+Width="38" Height="48"
+Canvas.Left="913" Canvas.Top="446"
+IsHitTestVisible="False" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <Button x:Name="Button2"
+ Style="{StaticResource ImageButtonStyle}"
+ Width="52" Height="55"
+ Canvas.Left="906" Canvas.Top="439"
+ Background="Transparent"
+ Click="Button_Click_1" RenderTransformOrigin="0.5,0.637" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+        </Canvas>
+        <StackPanel Margin="848,0,0,432"/>
+        <Image Margin="85,58,539,312" Source="/Image2.png" Stretch="Fill"/>
+        <Image Margin="545,67,136,329" Source="/Image1.png" Stretch="Fill"/>
+        <Image Margin="597,227,121,162" Source="/Image3.png" Stretch="Fill"/>
+
+    </Grid>
+</Window>

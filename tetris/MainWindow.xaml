@@ -1,0 +1,65 @@
+﻿<Window x:Class="tetris.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Главная" Height="400" Width="700" Background="White"  ResizeMode="CanMinimize" Icon="C:\Users\admin\Desktop\tetris\Снимок экрана 2025-05-18 144153.ico">
+    <Grid>
+
+        <Image HorizontalAlignment="Center"
+               Height="387"
+               VerticalAlignment="Top"
+               Width="700"
+               Source="/Снимок экрана 2025-04-18 175615.png"
+               RenderTransformOrigin="0.5,0.5" />
+
+        <Canvas>
+            <!-- Кнопка 1 -->
+            <Image Source="C:\Users\admin\Desktop\tetris\man_10951494.png"
+           Width="73" Height="69"
+           Canvas.Left="607" Canvas.Top="0"
+           IsHitTestVisible="False" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            <Button x:Name="Button1"
+            Style="{StaticResource ImageButtonStyle}"
+            Width="74" Height="69"
+            Canvas.Left="604" Canvas.Top="0"
+            Background="Transparent"
+            Click="Click1" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+
+            <!-- Кнопка 2 -->
+            <Image Source="C:\Users\admin\Desktop\tetris\play_15114644.png"
+           Width="62" Height="59"
+           Canvas.Left="319" Canvas.Top="237"
+           IsHitTestVisible="False"/>
+            <Button x:Name="Button3"
+            Style="{StaticResource ImageButtonStyle}"
+            Width="62" Height="59"
+            Canvas.Left="319" Canvas.Top="237"
+            Background="Transparent"
+            Click="Click3"/>
+
+            <!-- Кнопка 3 -->
+            <Image Source="C:\Users\admin\Desktop\tetris\pros-cons_7759710.png"
+           Width="62" Height="59"
+           Canvas.Left="8" Canvas.Top="10"
+           IsHitTestVisible="False"/>
+            <Button x:Name="Button4"
+            Style="{StaticResource ImageButtonStyle}"
+            Width="62" Height="59"
+            Canvas.Left="8" Canvas.Top="10"
+            Background="Transparent"
+            Click="Click4"/>
+
+            <!-- Кнопка 4 -->
+            <Image Source="C:\Users\admin\Desktop\tetris\rank_3736989.png"
+           Width="52" Height="55"
+           Canvas.Left="10" Canvas.Top="79"
+           IsHitTestVisible="False"/>
+            <Button x:Name="Button5"
+            Style="{StaticResource ImageButtonStyle}"
+            Width="52" Height="55"
+            Canvas.Left="10" Canvas.Top="79"
+            Background="Transparent"
+            Click="Button5_Click"/>
+        </Canvas>
+
+    </Grid>
+</Window>

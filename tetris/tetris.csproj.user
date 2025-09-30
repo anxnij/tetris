@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <ApplicationDefinition Update="App.xaml">
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="GameEnd.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="GameStart.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Play.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Player.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="profil.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Reg.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="rools.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="support.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Vhod.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="wins.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="GameEnd.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="GameStart.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="MainWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Play.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Player.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Reg.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="rools.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="support.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Vhod.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="wins.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>
